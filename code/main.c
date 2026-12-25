@@ -129,9 +129,9 @@ void addVertex(Vertex position, Vertex normal) {
  *
  *           r1
  *        _______........... y1
- *       /        \
- *      /           \   slope = (r0-r1)/(y1-y0)
- *     /             \
+ *       /       \
+ *      /         \   slope = (r0-r1)/(y1-y0)
+ *     /           \
  *     -------------........ y0
  *           r0
  *
@@ -267,8 +267,8 @@ void clearBuffer(Pixel buffer[HEIGHT][WIDTH]) {
 
 /*
  * Renderer
- * This is pretty rudimentary, we have a brightness ramp and  calculate every vertex in
- * the mesh, project it onto screen.
+ * This is pretty rudimentary, we have a brightness ramp and calculate brightness for every
+ * vertex in the mesh, then project it onto screen.
  * We use a depth buffer to make sure we're not accidentally rendering vertices that are
  * supposed to be obstructed.
  */
@@ -303,7 +303,7 @@ void renderTree(
 	}
 }
 
-// done with the murly graphics stuff, now to print stuff.
+// done with the murky graphics stuff, now to print stuff.
 void printBuffer(Pixel buffer[HEIGHT][WIDTH]) {
 	// move to top left
 	printf("\033[H");
