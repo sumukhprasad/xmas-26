@@ -28,16 +28,16 @@
 /*
  * Since the Y axis is vertical, our space looks something like this:
  *
- *		  +Y
- *		   ^
- *		   |
- *		   |	* (x,y,z)
- *		   |
- *		   |
- *		 O *----------> +X
- *		  /
- *		 /
- *	   +Z
+ *            +Y
+ *             ^
+ *             |
+ *             |     * (x,y,z)
+ *             |
+ *             |
+ *           O *----------> +X
+ *            /
+ *           /
+ *        +Z
  * This rudimentary 3d engine can render arbitrarily complex stuff, just not 
  * particularly fast. It will suffice for this, however.
  */
@@ -127,13 +127,13 @@ void addVertex(Vertex position, Vertex normal) {
 /*
  * Frustum is essentially a cut-up cone.
  *
- *		 r1
- *	   _______........... y1
- *	  /	   \
- *	 /		 \   slope = (r0-r1)/(y1-y0)
- *	/		   \
- *	-------------........ y0
- *		 r0
+ *           r1
+ *        _______........... y1
+ *       /        \
+ *      /           \   slope = (r0-r1)/(y1-y0)
+ *     /             \
+ *     -------------........ y0
+ *           r0
  *
  * ... then calculate the normal and push into our mesh, interpolate radius from start to end.
  */
